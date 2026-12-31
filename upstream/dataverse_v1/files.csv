@@ -1,0 +1,29 @@
+filename,bytes
+0_InstallPackagesandDebug.R,1920
+1_DataPrep.R,8712
+2_DataAnalysis.R,123518
+3_DataAnalysis_stata_TabA1FigA5.do,4254
+ActivistSurveyData.RDS,36876
+BiharPoliticianSurvey.RDS,32688
+DataAnalysis_Main.log,1645
+DataAnalysis_Main.msg,98
+DataAnalysis_stata_log.log,4290
+DataPrep.log,1423
+DelhiPOP_Approved - New Study.pdf,25484
+Figure2.pdf,6652
+FigureA10.pdf,4999
+FigureA13.pdf,4658
+FigureA2.pdf,5068
+FigureA6.pdf,4820
+FigureA7.pdf,4883
+FigureA8.pdf,4819
+Municipal_TurnoutMappingResData.csv,284791
+OriginalHindiSurvey.html,936637
+PoliticianSurveyData.dta,29684
+R58325 Harding CUREC Approval.pdf,228165
+TableA14.txt,7577
+TranslatedCodebookAndSurvey_English.xlsx,115800
+analysissurveydata.RDS,57783
+pge1_0.rda,23379997
+rawsurveydata.RDS,34533
+supplementarymaterial.pdf,26147831
