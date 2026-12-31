@@ -27,4 +27,4 @@ Run `Rscript findings/f025_index_scoring/check.R`. [Script](check.R) and [result
 
 Unanswered index items contribute zero. Both gap estimates retain their signs across all binary completions on the fixed sample.
 
-Run the [baseline](../../README.md) first. Commands use the repository root. [check.R](check.R) · [Earlier review](https://github.com/in-rolls/delhi_canvassing/pull/50)
+Run the [baseline](../../README.md) first. Commands use the repository root. [check.R](check.R)

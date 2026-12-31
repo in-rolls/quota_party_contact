@@ -26,4 +26,4 @@ This post hoc sensitivity changes the comparison and its weights. Two regions ha
 
 The estimated narrowing drops from 7.71 to 1.87 points within the three regions. Sparse overlap limits interpretation of this alternative comparison.
 
-Run the [baseline](../../README.md) first. Commands use the repository root. [check.R](check.R) · [Earlier review](https://github.com/in-rolls/delhi_canvassing/pull/14)
+Run the [baseline](../../README.md) first. Commands use the repository root. [check.R](check.R)

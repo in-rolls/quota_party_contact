@@ -18,4 +18,4 @@ Run `Rscript findings/f022_overall_precision/check.R` with clubSandwich. [Script
 
 The overall difference is −0.28 points. The 95% interval spans −6.48 to +5.92, leaving room for meaningful differences.
 
-Run the [baseline](../../README.md) first. Commands use the repository root. [check.R](check.R) · [Earlier review](https://github.com/in-rolls/delhi_canvassing/pull/44)
+Run the [baseline](../../README.md) first. Commands use the repository root. [check.R](check.R)

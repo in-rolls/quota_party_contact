@@ -23,4 +23,4 @@ Run `Rscript findings/f019_vote_totals/check.R`. [Script](check.R) checks the tw
 
 Five ward-years have fewer voters than votes for the top two. Neither flagged 2017 ward enters the survey. The source of the discrepancy remains open.
 
-Run the [baseline](../../README.md) first. Commands use the repository root. [check.R](check.R) · [Earlier review](https://github.com/in-rolls/delhi_canvassing/pull/38)
+Run the [baseline](../../README.md) first. Commands use the repository root. [check.R](check.R)

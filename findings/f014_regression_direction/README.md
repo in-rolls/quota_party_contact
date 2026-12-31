@@ -14,4 +14,4 @@ The −.587 in column 4 is a difference in prior candidate counts. Reading it as
 
 Eight balance slopes compare prior outcomes across later reservation groups. Reading them as changes in reservation probability changes their units.
 
-Run the [baseline](../../README.md) first. Commands use the repository root. [check.R](check.R) · [Earlier review](https://github.com/in-rolls/delhi_canvassing/pull/28)
+Run the [baseline](../../README.md) first. Commands use the repository root. [check.R](check.R)

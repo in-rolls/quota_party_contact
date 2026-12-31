@@ -24,4 +24,4 @@ Run `Rscript findings/f021_question_order/check.R` with readxl and clubSandwich.
 
 Both forms put voting immediately before contact. The forms establish order but cannot establish elapsed time or recall bias.
 
-Run the [baseline](../../README.md) first. Commands use the repository root. [check.R](check.R) · [Earlier review](https://github.com/in-rolls/delhi_canvassing/pull/42)
+Run the [baseline](../../README.md) first. Commands use the repository root. [check.R](check.R)

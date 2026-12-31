@@ -24,4 +24,4 @@ Run `python3 reproduction/check.py` and `Rscript findings/f015_men_participation
 
 All six A16 standard errors trace to other models. The non-electoral slope’s standard error falls from .021 to .011.
 
-Run the [baseline](../../README.md) first. Commands use the repository root. [check.R](check.R) · [Earlier review](https://github.com/in-rolls/delhi_canvassing/pull/30)
+Run the [baseline](../../README.md) first. Commands use the repository root. [check.R](check.R)

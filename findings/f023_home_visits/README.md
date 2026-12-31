@@ -24,4 +24,4 @@ Run `Rscript findings/f023_home_visits/check.R`. The [script](check.R) locates t
 
 The Hindi item includes visits to the home. It cannot establish how many respondents personally met a visitor.
 
-Run the [baseline](../../README.md) first. Commands use the repository root. [check.R](check.R) · [Earlier review](https://github.com/in-rolls/delhi_canvassing/pull/46)
+Run the [baseline](../../README.md) first. Commands use the repository root. [check.R](check.R)

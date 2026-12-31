@@ -16,4 +16,4 @@ Run `python3 reproduction/check.py` followed by this check of [the extracted cel
 
 Women in reserved wards report 21.1 points less contact from men-only groups than men in open wards. The positive 7.7 points measures the change in the gap.
 
-Run the [baseline](../../README.md) first. Commands use the repository root. [check.py](check.py) · [Earlier review](https://github.com/in-rolls/delhi_canvassing/pull/5)
+Run the [baseline](../../README.md) first. Commands use the repository root. [check.py](check.py)

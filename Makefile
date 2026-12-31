@@ -10,3 +10,7 @@ check:
 
 analysis:
 	Rscript reproduction/analysis.R --skip-pdf
+
+.PHONY: counts
+counts:
+	python3 reproduction/counts.py

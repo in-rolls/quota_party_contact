@@ -27,4 +27,4 @@ Run `Rscript findings/f016_interviewer_variation/check.R`. [Script](check.R) · 
 
 Recorded contact varies sharply by interviewer. Removing any one leaves the interaction positive. Assignment and reporting explanations remain unresolved.
 
-Run the [baseline](../../README.md) first. Commands use the repository root. [check.R](check.R) · [Earlier review](https://github.com/in-rolls/delhi_canvassing/pull/32)
+Run the [baseline](../../README.md) first. Commands use the repository root. [check.R](check.R)

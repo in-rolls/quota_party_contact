@@ -8,7 +8,7 @@ The estimate is +.061. The [Delhi election commission, p. 2](https://sec.delhi.g
 
 ## What the check shows
 
-Only one of 816 municipal rows has votes3 greater than votes2. The file assigns second place to 2,809 votes and third place to 6,401. Using the deposited 23,057 denominator, the margin falls from 44.04 to 28.46 points. Holding the model fixed and restandardizing the regressor changes the margin slope from .0613 to .0521. The numeric gender slope moves from .02465 to .02439. Its direction is discussed separately in [PR 26](https://github.com/in-rolls/delhi_canvassing/pull/26).
+Only one of 816 municipal rows has votes3 greater than votes2. The file assigns second place to 2,809 votes and third place to 6,401. Using the deposited 23,057 denominator, the margin falls from 44.04 to 28.46 points. Holding the model fixed and restandardizing the regressor changes the margin slope from .0613 to .0521. The numeric gender slope moves from .02465 to .02439. Its direction is discussed separately in [the gender coding check](../f013_gender_reference/README.md).
 
 The same margin occurs on three complete female candidacies in AJPS Appendix A6. The major-party slopes change by less than .005 percentage points each. This correction does not affect the central contact regression.
 
@@ -20,4 +20,4 @@ Run `Rscript findings/f018_runner_up/check.R` with haven and the sibling [AJPS d
 
 Correcting the runner-up reduces the A17 margin coefficient from .0613 to .0521. The gender coefficient barely moves.
 
-Run the [baseline](../../README.md) first. Commands use the repository root. [check.R](check.R) · [Earlier review](https://github.com/in-rolls/delhi_canvassing/pull/36)
+Run the [baseline](../../README.md) first. Commands use the repository root. [check.R](check.R)

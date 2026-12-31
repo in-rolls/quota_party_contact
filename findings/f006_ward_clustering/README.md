@@ -20,4 +20,4 @@ For men in reserved wards, contact is associated with a .062 increase in the non
 
 All 48 printed errors match ordinary regression errors. Ward adjustments change uncertainty in both directions. The association remains observational.
 
-Run the [baseline](../../README.md) first. Commands use the repository root. [check.R](check.R) · [Earlier review](https://github.com/in-rolls/delhi_canvassing/pull/12)
+Run the [baseline](../../README.md) first. Commands use the repository root. [check.R](check.R)
