@@ -57,6 +57,10 @@ Only verified findings are ranked. The first rows address the paper's central co
 * [Ward bootstrap](findings/f024_ward_bootstrap/README.md) · [Issue 48](https://github.com/in-rolls/quota_party_contact/issues/48) · [PR 49](https://github.com/in-rolls/quota_party_contact/pull/49) — For any visit, the change among women has bootstrap p = .437. The change in the gap has p = .065. The two tests answer different questions.
 * [Who visited women?](findings/f026_visitor_composition/README.md) · [Issue 52](https://github.com/in-rolls/quota_party_contact/issues/52) · [PR 53](https://github.com/in-rolls/quota_party_contact/pull/53) — Among women, visits from women-only groups rise 9.16 points, while those from men-only groups fall 8.61. Mixed and unremembered groups complete the accounting.
 
+## Interviewer sensitivity
+
+[Response similarity and repeated answers](findings/f027_interviewer_patterns/README.md) · Three of 16 interviewers recorded unusually similar responses within ward, supervisor team and respondent sex. Omitting those three changes the estimated narrowing from 7.71 to 6.78 points. All 560 possible three-interviewer omissions preserve the sign. Neighborhood assignments may explain the similarity. Run `make interviewers` with the linked Python package.
+
 ## Open questions
 
 * [Interviewers](findings/f016_interviewer_variation/README.md) · [Issue 32](https://github.com/in-rolls/quota_party_contact/issues/32) · [PR 33](https://github.com/in-rolls/quota_party_contact/pull/33) — Recorded contact varies sharply by interviewer. Removing any one leaves the interaction positive. Assignment and reporting explanations remain unresolved. Station assignments and field records would help.

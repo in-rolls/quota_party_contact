@@ -14,3 +14,8 @@ analysis:
 .PHONY: counts
 counts:
 	python3 reproduction/counts.py
+
+.PHONY: interviewers
+interviewers:
+	sh findings/f027_interviewer_patterns/run.sh
+	git diff --exit-code -- findings/f027_interviewer_patterns/results
