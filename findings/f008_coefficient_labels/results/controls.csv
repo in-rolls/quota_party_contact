@@ -1,0 +1,10 @@
+"column","label","term","printed","b"
+"A3.4","Woman","ownhouse",0.005,0.00499975892109432
+"A3.4","At least 10th","d_gender",-0.127,-0.126930157107913
+"A3.4","Age","evermarried",0.012,0.0124551247660219
+"A4.4","OBC","factor(casterel2)1",0.005,0.00530993752125394
+"A4.4","SC/ST","factor(casterel2)2",0.047,0.0474707055893651
+"A6.2","OBC","ownhouse",0.118,0.118218266505575
+"A6.2","SC/ST","factor(casterel2)1",0.017,0.0170798131069971
+"A6.2","Muslim","factor(casterel2)2",0.018,0.0177899037919696
+"A6.2","Own House","factor(casterel2)3",-0.042,-0.0422393213761734
