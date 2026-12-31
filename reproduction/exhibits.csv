@@ -1,0 +1,38 @@
+exhibit,method,output,assessment
+Data preparation,patched,analysissurveydata.RDS,78 columns identical on 1664 rows
+Table1,patched,,PDF export skipped
+Table2,patched,Table2.txt,Interaction coefficients and printed SEs match. Outcome-specific SEs examined separately.
+Table3,patched,Table3.txt,Selected coefficients and interaction SE match. Bootstrap varies.
+TableA1,not run,,Stata unavailable
+TableA2,patched,,PDF export skipped
+TableA3,patched,TableA3.txt,Generated only
+TableA4,patched,TableA4.txt,Generated only
+TableA5,patched,TableA5.txt,Generated only
+TableA6,patched,TableA6.txt,Generated only
+TableA7,patched,TableA7.txt,Generated only
+TableA8,patched,TableA8.txt,Generated only
+TableA9,patched,TableA9.txt,Generated only
+TableA10,patched,TableA10.txt,Generated only
+TableA11,patched,TableA11.txt,Generated only
+TableA12,patched,TableA12.txt,Generated only
+TableA13,patched,TableA13.txt,Generated only
+TableA14,patched,TableA14.txt,Matches deposited text except bootstrap row
+TableA15,patched,TableA15.txt,Generated only
+TableA16,patched,TableA16.txt,Generated only
+TableA17,not run,,Stata unavailable
+Figure1,not run,,No generated output assessed
+Figure2,patched,Figure2.pdf,Generated only
+Figure3,patched,Figure3.pdf,Generated only
+FigureA1,not run,,No generated output assessed
+FigureA2,patched,FigureA2.pdf,Generated only
+FigureA3,not run,,No generated output assessed
+FigureA4,not run,,No generated output assessed
+FigureA5,not run,,Stata unavailable
+FigureA6,patched,FigureA6.pdf,Generated only
+FigureA7,patched,FigureA7.pdf,Generated only
+FigureA8,patched,FigureA8.pdf,Generated only
+FigureA9,patched,FigureA9.pdf,Generated only
+FigureA10,patched,FigureA10.pdf,Generated only
+FigureA11,not run,,No generated output assessed
+FigureA12,not run,,No generated output assessed
+FigureA13,patched,FigureA13.pdf,Generated only
