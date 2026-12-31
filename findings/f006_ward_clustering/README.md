@@ -6,7 +6,7 @@
 
 # Which uncertainty intervals accompany the contact results?
 
-The supplement, p. 7, says errors throughout the appendix are clustered at the constituency level. Run `Rscript --vanilla findings/f006_ward_clustering/check.R` with clubSandwich. [Results](results/cluster.csv) compare 48 contact standard errors at the printed three decimals.
+The supplement, p. 7, says errors throughout the appendix are clustered at the constituency level. Run `Rscript findings/f006_ward_clustering/check.R` with clubSandwich. [Results](results/cluster.csv) compare 48 contact standard errors at the printed three decimals.
 
 * **48/48** match ordinary linear regression, which treats respondents as independent with equal residual variance.
 * **0/48** match the paper's ward-clustered CR0 procedure used elsewhere.

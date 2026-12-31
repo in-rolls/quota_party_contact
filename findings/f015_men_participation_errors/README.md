@@ -18,7 +18,7 @@ All three slope errors and all three intercept errors reproduce from the old obj
 
 ## Reproduce
 
-Run `python3 reproduction/check.py` and `Rscript --vanilla findings/f015_men_participation_errors/check.R` with clubSandwich and sandwich. [Script](check.R) checks the published coefficients and verifies the intended CR0 errors using two packages. [All twelve comparisons](results/a16.csv).
+Run `python3 reproduction/check.py` and `Rscript findings/f015_men_participation_errors/check.R` with clubSandwich and sandwich. [Script](check.R) checks the published coefficients and verifies the intended CR0 errors using two packages. [All twelve comparisons](results/a16.csv).
 
 ## Implications
 

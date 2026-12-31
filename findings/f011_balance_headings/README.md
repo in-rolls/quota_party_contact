@@ -6,7 +6,7 @@
 
 # Table A2 has the two headers reversed
 
-The intercept of the regression on res2017 is the open-ward mean. The code returns that mean first and the reserved mean second, then assigns the opposite headers (2_DataAnalysis.R, lines 1939–1977, 2026). Run `Rscript --vanilla findings/f011_balance_headings/check.R` to compute [group means](results/balance.csv) directly.
+The intercept of the regression on res2017 is the open-ward mean. The code returns that mean first and the reserved mean second, then assigns the opposite headers (2_DataAnalysis.R, lines 1939–1977, 2026). Run `Rscript findings/f011_balance_headings/check.R` to compute [group means](results/balance.csv) directly.
 
 The 680 open-ward respondents average 36.946 years and the 769 reserved-ward respondents average 36.103. The printed difference of −.843 is the correct reserved minus open contrast. Reordering the means leaves the test unchanged.
 

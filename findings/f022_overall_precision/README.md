@@ -12,7 +12,7 @@ These calculations do not reconstruct an undocumented planning model. Different 
 
 ## Reproduce
 
-Run `Rscript --vanilla findings/f022_overall_precision/check.R` with clubSandwich. [Script](check.R) checks both contrasts against fitted regressions. [Power grid](results/precision.csv) uses probability units.
+Run `Rscript findings/f022_overall_precision/check.R` with clubSandwich. [Script](check.R) checks both contrasts against fitted regressions. [Power grid](results/precision.csv) uses probability units.
 
 ## Implications
 

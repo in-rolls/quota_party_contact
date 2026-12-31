@@ -21,7 +21,7 @@ Assigning all missing answers in the deposited records first against and then in
 
 ## Reproduce
 
-Run `Rscript --vanilla findings/f020_bihar_campaigns/check.R` with haven. [Script](check.R) · [Counts and bounds](results/campaign.csv).
+Run `Rscript findings/f020_bihar_campaigns/check.R` with haven. [Script](check.R) · [Counts and bounds](results/campaign.csv).
 
 ## Implications
 

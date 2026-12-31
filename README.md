@@ -10,7 +10,7 @@ The patched preparation script reproduced all 78 columns for 1,664 respondents. 
 
 **Execution changes.** Preparation skips only the RStudio setup and logging calls. Analysis replaces working-directory discovery with isolated execution, uses the authors’ stargazer fix in a private library, adds fastDummies for line 1805 and skips the Table 1 and A2 PDF exports because Chrome could not launch here. The installer omitted fastDummies. We saw package build warnings, table-formatting warnings and a bootstrap confidence-inversion warning. A generated file alone is not evidence of a match.
 
-The printed Table 3 bootstrap p-value is .064. One run gave .064 and the completed run gave .061. The randomization p-value was .061. The deposited Table A14 text and the completed run differed only in the bootstrap row, with no change at 5%. [Run comparison](reproduction/simulation.csv). Software versions and random draws can matter.
+The printed Table 3 bootstrap p-value is .064. Three runs gave .064, .061 and .067, in that order. The third used the locked environment. The randomization p-value was .061. The deposited Table A14 text and the second run differed only in the bootstrap row, with no change at 5%. [Run comparison](reproduction/simulation.csv). Across the 16 text tables, only bootstrap rows in eight files changed across runs. No printed p-value crossed .05. [Three-run comparison](reproduction/bootstrap_runs.csv). These are rounded values. A printed zero can reflect rounding.
 
 ## Ranked findings
 
@@ -55,13 +55,13 @@ Only verified findings are ranked. The first rows address the paper's central co
 
 ## Run from the repository root
 
-1. [Restore the deposit](upstream/dataverse_v1/README.md). Use R, Python 3, Poppler, curl and shasum. The [R library inventory](reproduction/packages.csv) records tested versions. Run `Rscript --vanilla reproduction/setup.R` for missing packages and the isolated patch. The setup uses CRAN and may require a compiler. The exact historical environment is not pinned.
+1. [Restore the deposit](upstream/dataverse_v1/README.md). Use R, Python 3, Poppler, curl and shasum. The [R library inventory](reproduction/packages.csv) records tested versions. Run `make restore` from the checkout root. [renv.lock](renv.lock) records the R environment used for this review. It does not reconstruct the original historical environment. The [setup script](reproduction/setup.R) separately builds the modified stargazer 5.2.3 in `data/patch` from verified source. A compiler may be required.
 2. Run `./reproduction/run.sh` to verify hashes, rebuild the survey, extract published statistics and independently fit contact models. If publisher downloads are unavailable, place the article and supplement at `data/article.pdf` and `data/supplement.pdf`. The script checks their hashes.
-3. Run `Rscript --vanilla reproduction/analysis.R --skip-pdf`. Run `Rscript --vanilla reproduction/compare.R RUN_DIRECTORY/2_Output` with the local directory printed by the first command. Omit the flag to try both exports with webshot2 and Chrome. Output stays in ignored storage.
+3. Run `Rscript reproduction/analysis.R --skip-pdf`. Run `Rscript reproduction/compare.R RUN_DIRECTORY/2_Output` with the local directory printed by the first command. Omit the flag to try both exports with webshot2 and Chrome. Output stays in ignored storage. For three runs, pass the three output directories in chronological order to `Rscript reproduction/compare_runs.R`. The comparison stops if any other row changes. Run the third analysis with the locked environment to match the column labels.
 4. For cross-study checks, restore the [AJPS inputs](https://doi.org/10.7910/DVN/9XPV4I) under the sibling quota_nominations checkout and use the pinned Delhi election release in the ballot check. [External hashes](reproduction/external.sha256) identify those inputs. The ballot check also uses pandas and pyarrow.
 
 The [earlier review](https://github.com/in-rolls/delhi_canvassing) preserves the original discussions. The source files, respondent records and private logs remain local.
 
 ## Run the finding checks
 
-After restoring the study, the [Delhi candidate file](findings/f003_candidates_and_winners/README.md) and both AJPS inputs, run `./run_checks.sh`. Each folder also has a standalone command. The full set compares printed claims, independent fits and counting rules. It leaves the slower patched analysis as a separate step. Use `git diff --exit-code -- reproduction/results findings` after a run to check for drift in the stored results.
+After restoring the study, the [Delhi candidate file](findings/f003_candidates_and_winners/README.md) and both AJPS inputs, run `make check` to run all checks and compare the results with Git. Each folder also has a standalone command. The full set compares printed claims, independent fits and counting rules. It leaves the slower patched analysis as a separate step. Use `git diff --exit-code -- reproduction/results findings` after a run to check for drift in the stored results.

@@ -14,7 +14,7 @@ The same margin occurs on three complete female candidacies in AJPS Appendix A6.
 
 ## Reproduce
 
-Run `Rscript --vanilla findings/f018_runner_up/check.R` with haven and the sibling [AJPS data](https://doi.org/10.7910/DVN/9XPV4I) restored. [Script](check.R) checks the unique match on margin, winner share and region in the anonymized APSR file. [Before and after](results/margin.csv) use the original denominators. The SEC PDF matches Git blob d056b210bd4a2548711a065a0b4e765680cbd7cd.
+Run `Rscript findings/f018_runner_up/check.R` with haven and the sibling [AJPS data](https://doi.org/10.7910/DVN/9XPV4I) restored. [Script](check.R) checks the unique match on margin, winner share and region in the anonymized APSR file. [Before and after](results/margin.csv) use the original denominators. The SEC PDF matches Git blob d056b210bd4a2548711a065a0b4e765680cbd7cd.
 
 ## Implications
 

@@ -40,7 +40,7 @@ The last visitor category accounts for 7 women in open wards and 9 in reserved w
 
 ## Reproduce
 
-Run `Rscript --vanilla reproduction/contact.R` and `Rscript --vanilla findings/f026_visitor_composition/check.R` with the [deposited files](https://doi.org/10.7910/DVN/CLYDWU). The [script](check.R) checks each respondent's categories against any visit and each estimated change against raw proportions. [Results](results/reach.csv) use ward-clustered CR0 standard errors, matching the paper's conventional calculation.
+Run `Rscript reproduction/contact.R` and `Rscript findings/f026_visitor_composition/check.R` with the [deposited files](https://doi.org/10.7910/DVN/CLYDWU). The [script](check.R) checks each respondent's categories against any visit and each estimated change against raw proportions. [Results](results/reach.csv) use ward-clustered CR0 standard errors, matching the paper's conventional calculation.
 
 ## Implications
 

@@ -21,7 +21,7 @@ Women report 11.66 points less contact than men overall. Comparing within ward t
 
 ## Reproduce
 
-Run `Rscript --vanilla findings/f016_interviewer_variation/check.R`. [Script](check.R) · [All 16 aggregates, sorted without names](results/interviewers.csv). Interview-to-polling-station assignments and field audit records would help distinguish composition from measurement.
+Run `Rscript findings/f016_interviewer_variation/check.R`. [Script](check.R) · [All 16 aggregates, sorted without names](results/interviewers.csv). Interview-to-polling-station assignments and field audit records would help distinguish composition from measurement.
 
 ## Implications
 

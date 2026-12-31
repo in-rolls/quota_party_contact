@@ -6,7 +6,7 @@
 
 # Which variable is on the left in A1?
 
-The heading and note identify 2012 reservation as the dependent variable. In the Stata file lines 96–110 the first eight models instead regress 2007 outcomes on the 2012 indicator. Column 9 has the stated direction. Run `Rscript --vanilla findings/f014_regression_direction/check.R` for [both slopes](results/direction.csv).
+The heading and note identify 2012 reservation as the dependent variable. In the Stata file lines 96–110 the first eight models instead regress 2007 outcomes on the 2012 indicator. Column 9 has the stated direction. Run `Rscript findings/f014_regression_direction/check.R` for [both slopes](results/direction.csv).
 
 The −.587 in column 4 is a difference in prior candidate counts. Reading it as a probability response per candidate would change its units and magnitude. Comparing pre-treatment means across groups is reasonable for balance. The heading and note need clarification. The table covers 2007 and 2012, so its direct evidentiary scope is earlier than the 2017 survey.
 

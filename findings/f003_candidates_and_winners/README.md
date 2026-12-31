@@ -24,7 +24,7 @@ python3 findings/f003_candidates_and_winners/check.py
 
 ## Does the difference matter in the survey?
 
-Run `Rscript --vanilla findings/f003_candidates_and_winners/check.R` after the ballot check with analysissurveydata.RDS and Municipal_TurnoutMappingResData.csv in data/deposit/. Matching the 17 survey names and 2017 reservation status resolves the two wards named Ram Nagar. The status is used to match them, so this cannot independently validate its coding.
+Run `Rscript findings/f003_candidates_and_winners/check.R` after the ballot check with analysissurveydata.RDS and Municipal_TurnoutMappingResData.csv in data/deposit/. Matching the 17 survey names and 2017 reservation status resolves the two wards named Ram Nagar. The status is used to match them, so this cannot independently validate its coding.
 
 One of the eight wards open to both sexes had a major-party woman on the ballot. In Nand Nagri (32-E), KR. Rinku won for INC. This is consistent with correct quota coding. A ward without a women's quota can elect a woman.
 

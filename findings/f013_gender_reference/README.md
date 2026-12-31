@@ -6,7 +6,7 @@
 
 # The response-rate comparison in Table A17
 
-Run `Rscript --vanilla findings/f013_gender_reference/check.R` with haven and sandwich. The do-file labels gender1 as Female at line 23, but line 27 enters a numeric regressor with F = 1 and M = 2. The slope therefore measures men minus women. The [female indicator](results/response.csv) yields −.025 instead of +.025. The robust SE and all fitted probabilities are unchanged. This does not alter the conclusion that the data show little evidence of differential response by gender.
+Run `Rscript findings/f013_gender_reference/check.R` with haven and sandwich. The do-file labels gender1 as Female at line 23, but line 27 enters a numeric regressor with F = 1 and M = 2. The slope therefore measures men minus women. The [female indicator](results/response.csv) yields −.025 instead of +.025. The robust SE and all fitted probabilities are unchanged. This does not alter the conclusion that the data show little evidence of differential response by gender.
 
 ## Implications
 

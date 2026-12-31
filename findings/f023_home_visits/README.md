@@ -18,7 +18,7 @@ Separately, allow the 63 missing answers to be either yes or no with all observe
 
 ## Reproduce
 
-Run `Rscript --vanilla findings/f023_home_visits/check.R`. The [script](check.R) locates the question in the Hindi file and rebuilds the [four groups](results/personal.csv) from raw labels. It checks the minimum integer changes on either side of each threshold.
+Run `Rscript findings/f023_home_visits/check.R`. The [script](check.R) locates the question in the Hindi file and rebuilds the [four groups](results/personal.csv) from raw labels. It checks the minimum integer changes on either side of each threshold.
 
 ## Implications
 
