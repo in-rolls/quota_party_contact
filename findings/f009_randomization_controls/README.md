@@ -18,4 +18,4 @@ This calculation uses an illustrative exchangeable-ward design. The sample was d
 
 Matching the controls changes the illustrative interaction test for any contact from .085 to .082. Neither crosses .05.
 
-Run the [baseline](../../README.md) first. Commands use the repository root. [check.R](check.R) · [Earlier review](https://github.com/in-rolls/delhi_canvassing/pull/18)
+Run the [baseline](../../README.md) first. Commands use the repository root. [check.R](check.R)

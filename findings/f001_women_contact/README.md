@@ -16,4 +16,4 @@ Run `python3 reproduction/check.py` and then this check of [the extracted cells]
 
 The gap narrows by 7.71 points. The change for women alone implies about 760 additional women reporting a visit per 20,000 women using rounded coefficients, with substantial uncertainty.
 
-Run the [baseline](../../README.md) first. Commands use the repository root. [check.py](check.py) · [Earlier review](https://github.com/in-rolls/delhi_canvassing/pull/4)
+Run the [baseline](../../README.md) first. Commands use the repository root. [check.py](check.py)

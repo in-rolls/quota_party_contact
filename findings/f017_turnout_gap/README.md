@@ -24,4 +24,4 @@ Run `Rscript findings/f017_turnout_gap/check.R` with readxl. [Script](check.R) m
 
 The reported turnout gap is 5.54 points versus 0.03 in the corresponding municipal counts. These populations differ and the comparison cannot establish misreporting.
 
-Run the [baseline](../../README.md) first. Commands use the repository root. [check.R](check.R) · [Earlier review](https://github.com/in-rolls/delhi_canvassing/pull/34)
+Run the [baseline](../../README.md) first. Commands use the repository root. [check.R](check.R)

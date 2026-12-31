@@ -2,6 +2,7 @@
 set -eu
 cd "$(dirname "$0")"
 ./reproduction/run.sh
+python3 reproduction/counts.py
 shasum -a 256 -c reproduction/external.sha256
 for dir in findings/f*/; do
   echo "$dir"

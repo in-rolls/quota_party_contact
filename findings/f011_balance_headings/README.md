@@ -14,4 +14,4 @@ The 680 open-ward respondents average 36.946 years and the 769 reserved-ward res
 
 Open and reserved means are reversed in the headings. The reported difference and test survive.
 
-Run the [baseline](../../README.md) first. Commands use the repository root. [check.R](check.R) · [Earlier review](https://github.com/in-rolls/delhi_canvassing/pull/22)
+Run the [baseline](../../README.md) first. Commands use the repository root. [check.R](check.R)

@@ -27,4 +27,4 @@ Run `Rscript findings/f020_bihar_campaigns/check.R` with haven. [Script](check.R
 
 The Bihar graph uses 1,562 responses. Missing answers allow either direction of the comparison. The caption count still needs reconciliation.
 
-Run the [baseline](../../README.md) first. Commands use the repository root. [check.R](check.R) · [Earlier review](https://github.com/in-rolls/delhi_canvassing/pull/40)
+Run the [baseline](../../README.md) first. Commands use the repository root. [check.R](check.R)

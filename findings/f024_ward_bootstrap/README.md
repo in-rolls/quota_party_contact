@@ -31,4 +31,4 @@ Changing the reference sex leaves fitted values identical and directly tests the
 
 For any visit, the change among women has bootstrap p = .437. The change in the gap has p = .065. The two tests answer different questions.
 
-Run the [baseline](../../README.md) first. Commands use the repository root. [check.R](check.R) · [Earlier review](https://github.com/in-rolls/delhi_canvassing/pull/48)
+Run the [baseline](../../README.md) first. Commands use the repository root. [check.R](check.R)

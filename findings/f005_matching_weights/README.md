@@ -18,4 +18,4 @@ For women in open wards the voting association falls from 7.69 to 3.01 points wh
 
 All 12 contact coefficients reproduce without full matching on the same rows. Applying weights changes some magnitudes, especially the open-ward voting association for women.
 
-Run the [baseline](../../README.md) first. Commands use the repository root. [check.R](check.R) · [Earlier review](https://github.com/in-rolls/delhi_canvassing/pull/10)
+Run the [baseline](../../README.md) first. Commands use the repository root. [check.R](check.R)

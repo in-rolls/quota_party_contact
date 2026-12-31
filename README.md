@@ -2,6 +2,17 @@
 
 [Article](https://doi.org/10.1017/S0003055423000953) · [Dataverse V1](https://doi.org/10.7910/DVN/CLYDWU) · [Exhibit ledger](reproduction/exhibits.csv)
 
+## What changed for women?
+
+In [Table 3, column 2](findings/f001_women_contact/README.md), the gap in reported party contact narrows by 7.71 percentage points. Women’s contact rises by 3.82 points and men’s falls by 3.89. The paper’s estimate of 1,540 additional women applies the full change in the gap to 20,000 women. Applying the women’s estimate gives **763 additional women**. The approximate 95% interval runs from 959 fewer to 2,486 more using the paper’s conventional ward-clustered calculation. The count is an extrapolation.
+
+| Reported any contact | Open wards | Reserved wards | Change |
+|---|---:|---:|---:|
+| Women | 186/361 (51.52%) | 228/412 (55.34%) | +3.82 points |
+| Men | 265/394 (67.26%) | 275/434 (63.36%) | −3.89 points |
+
+Run `make counts` with Python 3 alone to check the eight [contrasts](reproduction/results/contrasts.csv) against [four aggregate rows](reproduction/results/respondents.csv). For example, the [Table 2 comparison](findings/f002_male_activist_contrast/README.md) of women in reserved wards with men in open wards gives 25/412 minus 107/394, or −21.09 points for visits by men-only groups. These counts check the arithmetic. Estimating uncertainty requires the ward-level information in the original data.
+
 ## Reproduction
 
 The patched preparation script reproduced all 78 columns for 1,664 respondents. The analysis generated 25 files. Table 3 column 2 reproduces the reservation-by-gender interaction of .077 (SE .037) on 1,601 respondents. The [independent contrasts](reproduction/results/contrasts.csv) measure a different quantity for women alone, +.0382 (SE .0439). The corresponding men's change is −.0389. The narrower gap has contributions from both groups.
@@ -58,10 +69,8 @@ Only verified findings are ranked. The first rows address the paper's central co
 1. [Restore the deposit](upstream/dataverse_v1/README.md). Use R, Python 3, Poppler, curl and shasum. The [R library inventory](reproduction/packages.csv) records tested versions. Run `make restore` from the checkout root. [renv.lock](renv.lock) records the R environment used for this review. It does not reconstruct the original historical environment. The [setup script](reproduction/setup.R) separately builds the modified stargazer 5.2.3 in `data/patch` from verified source. A compiler may be required.
 2. Run `./reproduction/run.sh` to verify hashes, rebuild the survey, extract published statistics and independently fit contact models. If publisher downloads are unavailable, place the article and supplement at `data/article.pdf` and `data/supplement.pdf`. The script checks their hashes.
 3. Run `Rscript reproduction/analysis.R --skip-pdf`. Run `Rscript reproduction/compare.R RUN_DIRECTORY/2_Output` with the local directory printed by the first command. Omit the flag to try both exports with webshot2 and Chrome. Output stays in ignored storage. For three runs, pass the three output directories in chronological order to `Rscript reproduction/compare_runs.R`. The comparison stops if any other row changes. Run the third analysis with the locked environment to match the column labels.
-4. For cross-study checks, restore the [AJPS inputs](https://doi.org/10.7910/DVN/9XPV4I) under the sibling quota_nominations checkout and use the pinned Delhi election release in the ballot check. [External hashes](reproduction/external.sha256) identify those inputs. The ballot check also uses pandas and pyarrow.
+4. For `make check`, place the two [AJPS deposit](https://doi.org/10.7910/DVN/9XPV4I) files listed in [external.sha256](reproduction/external.sha256) at the indicated relative paths. The sibling directory can be an ordinary local folder. No private repository access is required. For [the ballot check](findings/f003_candidates_and_winners/README.md), save the [pinned Delhi election release](https://github.com/in-rolls/local_elections_delhi/blob/0065924c91bde440e8e6eeeee3f2266dc84fac7c/data/release/2017/candidates.parquet) as `data/2017.parquet`. Install pandas and pyarrow. The full check runs the baseline and the individual findings. The separate figure and table generation in step 3 is optional for these checks.
 
-The [earlier review](https://github.com/in-rolls/delhi_canvassing) preserves the original discussions. The source files, respondent records and private logs remain local.
+## Data access
 
-## Run the finding checks
-
-After restoring the study, the [Delhi candidate file](findings/f003_candidates_and_winners/README.md) and both AJPS inputs, run `make check` to run all checks and compare the results with Git. Each folder also has a standalone command. The full set compares printed claims, independent fits and counting rules. It leaves the slower patched analysis as a separate step. Use `git diff --exit-code -- reproduction/results findings` after a run to check for drift in the stored results.
+Both survey deposits list custom terms. Review the [APSR terms](https://dataverse.harvard.edu/api/datasets/:persistentId/versions/1.0/customlicense?persistentId=doi:10.7910/DVN/CLYDWU) and [AJPS terms](https://dataverse.harvard.edu/api/datasets/:persistentId/versions/1.0/customlicense?persistentId=doi:10.7910/DVN/9XPV4I) before obtaining the original files. This review provides file fingerprints, independent scripts, aggregate survey results and election comparisons. Ward summaries identify geographic units. Interviewer comparisons omit names and interviewer identifiers. Keep source records, generated working files and logs local.

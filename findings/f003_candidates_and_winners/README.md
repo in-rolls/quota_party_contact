@@ -36,4 +36,4 @@ The APSR file Municipal_TurnoutMappingResData.csv supplies a direct cross-check.
 
 Across 134 open wards, 19 women ran and five won for the three parties. Dropping the sampled ward with a woman winner barely changes the estimated gap.
 
-Run the [baseline](../../README.md) first. Commands use the repository root. [check.py](check.py) · [check.R](check.R) · [Earlier review](https://github.com/in-rolls/delhi_canvassing/pull/6)
+Run the [baseline](../../README.md) first. Commands use the repository root. [check.py](check.py) · [check.R](check.R)

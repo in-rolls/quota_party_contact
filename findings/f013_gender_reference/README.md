@@ -12,4 +12,4 @@ Run `Rscript findings/f013_gender_reference/check.R` with haven and sandwich. Th
 
 Recoding the A17 predictor as a female indicator reverses its sign while preserving fitted values.
 
-Run the [baseline](../../README.md) first. Commands use the repository root. [check.R](check.R) · [Earlier review](https://github.com/in-rolls/delhi_canvassing/pull/26)
+Run the [baseline](../../README.md) first. Commands use the repository root. [check.R](check.R)

@@ -20,4 +20,4 @@ These are conventional large-sample comparisons for a 17-ward sample. They isola
 
 For mixed visits the conventional p-value on the woman indicator changes from .002 to .374. The interaction conclusions at 5% survive.
 
-Run the [baseline](../../README.md) first. Commands use the repository root. [check.R](check.R) · [Earlier review](https://github.com/in-rolls/delhi_canvassing/pull/8)
+Run the [baseline](../../README.md) first. Commands use the repository root. [check.R](check.R)

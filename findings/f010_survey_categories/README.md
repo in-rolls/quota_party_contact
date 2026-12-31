@@ -16,4 +16,4 @@ Run `Rscript findings/f010_survey_categories/check.R` for [Table A4 sensitivity]
 
 The education indicator includes 362 respondents in grades 5–8. The unadjusted headline estimate uses neither disputed control.
 
-Run the [baseline](../../README.md) first. Commands use the repository root. [check.R](check.R) · [Earlier review](https://github.com/in-rolls/delhi_canvassing/pull/20)
+Run the [baseline](../../README.md) first. Commands use the repository root. [check.R](check.R)

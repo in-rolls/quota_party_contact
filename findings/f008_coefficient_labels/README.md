@@ -18,4 +18,4 @@ The table layouts differ. A single global relabeling would introduce more errors
 
 Several control coefficients describe different respondent characteristics than their labels suggest. Relabeling leaves fitted values unchanged.
 
-Run the [baseline](../../README.md) first. Commands use the repository root. [check.R](check.R) · [Earlier review](https://github.com/in-rolls/delhi_canvassing/pull/16)
+Run the [baseline](../../README.md) first. Commands use the repository root. [check.R](check.R)
