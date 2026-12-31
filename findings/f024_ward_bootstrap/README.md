@@ -23,7 +23,7 @@ Parentheses give two-sided p-values. The knowledge contrast offers some support 
 
 ## Reproduce
 
-Run `Rscript --vanilla findings/f024_ward_bootstrap/check.R` with [fwildclusterboot](https://s3alfisc.github.io/fwildclusterboot/reference/boottest.lm.html) 0.14.3. [Script](check.R) and [all 28 results](results/bootstrap.csv).
+Run `Rscript findings/f024_ward_bootstrap/check.R` with [fwildclusterboot](https://s3alfisc.github.io/fwildclusterboot/reference/boottest.lm.html) 0.14.3. [Script](check.R) and [all 28 results](results/bootstrap.csv).
 
 Changing the reference sex leaves fitted values identical and directly tests the slope for women. The interaction tests whether the slopes differ. Use the 1,601 contact respondents and the 1,640 with reported votes for the participation models as in A15–16. The null-imposed wild bootstrap flips residual signs together within each of 17 wards. The package warns about full enumeration by design. All 131,072 patterns include opposite signs with identical absolute statistics. This removes simulation noise (compare Table 3's .064 with .0647 here). It cannot validate how reservations or survey wards were selected.
 

@@ -55,9 +55,9 @@ Only verified findings are ranked. The first rows address the paper's central co
 
 ## Run from the repository root
 
-1. [Restore the deposit](upstream/dataverse_v1/README.md). Use R, Python 3, Poppler, curl and shasum. The [R library inventory](reproduction/packages.csv) records tested versions. Run `Rscript --vanilla reproduction/setup.R` for missing packages and the isolated patch. The setup uses CRAN and may require a compiler. The exact historical environment is not pinned.
+1. [Restore the deposit](upstream/dataverse_v1/README.md). Use R, Python 3, Poppler, curl and shasum. The [R library inventory](reproduction/packages.csv) records tested versions. Run `make restore` from the checkout root. [renv.lock](renv.lock) records the R environment used for this review. It does not reconstruct the original historical environment. The [setup script](reproduction/setup.R) separately builds the modified stargazer 5.2.3 in `data/patch` from verified source. A compiler may be required.
 2. Run `./reproduction/run.sh` to verify hashes, rebuild the survey, extract published statistics and independently fit contact models. If publisher downloads are unavailable, place the article and supplement at `data/article.pdf` and `data/supplement.pdf`. The script checks their hashes.
-3. Run `Rscript --vanilla reproduction/analysis.R --skip-pdf`. Run `Rscript --vanilla reproduction/compare.R RUN_DIRECTORY/2_Output` with the local directory printed by the first command. Omit the flag to try both exports with webshot2 and Chrome. Output stays in ignored storage.
+3. Run `Rscript reproduction/analysis.R --skip-pdf`. Run `Rscript reproduction/compare.R RUN_DIRECTORY/2_Output` with the local directory printed by the first command. Omit the flag to try both exports with webshot2 and Chrome. Output stays in ignored storage.
 4. For cross-study checks, restore the [AJPS inputs](https://doi.org/10.7910/DVN/9XPV4I) under the sibling quota_nominations checkout and use the pinned Delhi election release in the ballot check. [External hashes](reproduction/external.sha256) identify those inputs. The ballot check also uses pandas and pyarrow.
 
 The [earlier review](https://github.com/in-rolls/delhi_canvassing) preserves the original discussions. The source files, respondent records and private logs remain local.

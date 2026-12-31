@@ -17,7 +17,7 @@ Do not infer corrected sex-specific counts from candidate returns. The original 
 
 ## Reproduce
 
-Run `Rscript --vanilla findings/f019_vote_totals/check.R`. [Script](check.R) checks the two named pairs against the commission values. [Five flagged records](results/election_totals.csv).
+Run `Rscript findings/f019_vote_totals/check.R`. [Script](check.R) checks the two named pairs against the commission values. [Five flagged records](results/election_totals.csv).
 
 ## Implications
 

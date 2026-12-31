@@ -21,7 +21,7 @@ To maximize the contrast, set missing answers to one for women in reserved wards
 
 ## Reproduce
 
-Run `Rscript --vanilla findings/f025_index_scoring/check.R`. [Script](check.R) and [results](results/scoring.csv) include Table 1 means and sex-specific changes.
+Run `Rscript findings/f025_index_scoring/check.R`. [Script](check.R) and [results](results/scoring.csv) include Table 1 means and sex-specific changes.
 
 ## Implications
 

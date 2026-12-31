@@ -18,7 +18,7 @@ I repeated the [Figure 2](https://www.cambridge.org/core/services/aop-cambridge-
 
 ## Reproduce
 
-Run `Rscript --vanilla findings/f021_question_order/check.R` with readxl and clubSandwich. The [script](check.R) checks item ordering, keeps the original missing-item scoring and verifies both the index and slope decomposition. [All estimates](results/order.csv).
+Run `Rscript findings/f021_question_order/check.R` with readxl and clubSandwich. The [script](check.R) checks item ordering, keeps the original missing-item scoring and verifies both the index and slope decomposition. [All estimates](results/order.csv).
 
 ## Implications
 

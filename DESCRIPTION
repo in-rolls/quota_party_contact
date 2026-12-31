@@ -1,0 +1,33 @@
+Package: quotaPartyContact
+Type: Project
+Title: Reproduce the Delhi Party Contact Analysis
+Version: 0.0.1
+Imports:
+    MatchIt,
+    broom,
+    clubSandwich,
+    dplyr,
+    fastDummies,
+    fwildclusterboot,
+    ggplot2,
+    ggpubr,
+    haven,
+    kableExtra,
+    knitr,
+    lfe,
+    lmtest,
+    logr,
+    optmatch,
+    readxl,
+    renv,
+    ri2,
+    rlemon,
+    rstudioapi,
+    sandwich,
+    scales,
+    standardize,
+    stringr,
+    tidyr,
+    tidyverse,
+    webshot2,
+    wesanderson

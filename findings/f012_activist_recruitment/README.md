@@ -6,7 +6,7 @@
 
 # Who gets credit for recruitment?
 
-Run `Rscript --vanilla findings/f012_activist_recruitment/check.R` with the [AJPS deposit](https://doi.org/10.7910/DVN/9XPV4I) restored in the sibling repository. All 1,215 IDs, genders and parties coincide in order. [Results](results/recruitment.csv) release aggregate counts only.
+Run `Rscript findings/f012_activist_recruitment/check.R` with the [AJPS deposit](https://doi.org/10.7910/DVN/9XPV4I) restored in the sibling repository. All 1,215 IDs, genders and parties coincide in order. [Results](results/recruitment.csv) release aggregate counts only.
 
 APSR cites Figure A7 for over 80% crediting recruitment. In 2_DataAnalysis.R lines 1608–1636, the variable measures crediting someone for connecting the activist to the party. 930/1,215 = 76.54%. Even adding 28 positive pilot interviews gives 958/1,243 = 77.07%. The supplement p. 19 specifically mentions 28 pilots. Its party counts differ from the data by +29 AAP, −1 BJP and zero INC, so the total alone cannot identify the omitted records.
 

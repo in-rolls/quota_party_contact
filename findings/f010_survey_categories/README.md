@@ -10,7 +10,7 @@ In the English workbook baseline sheet, d_education code 3 means grades 5–8 an
 
 The same script at lines 62–72 groups 241 people under religion codes at least 2. Only 198 are coded Muslim. The remaining 43 include other religions and code 9. Present this as the actual code grouping.
 
-Run `Rscript --vanilla findings/f010_survey_categories/check.R` for [Table A4 sensitivity](results/coding.csv). The three rows retain the original threshold, include the entire 9–10 bin, or exclude that bin. These are coding alternatives. The unadjusted headline model uses neither control.
+Run `Rscript findings/f010_survey_categories/check.R` for [Table A4 sensitivity](results/coding.csv). The three rows retain the original threshold, include the entire 9–10 bin, or exclude that bin. These are coding alternatives. The unadjusted headline model uses neither control.
 
 ## Implications
 

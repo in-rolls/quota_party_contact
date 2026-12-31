@@ -18,7 +18,7 @@ For context, [page 1420](https://www.cambridge.org/core/services/aop-cambridge-c
 
 ## Reproduce
 
-Run `Rscript --vanilla findings/f017_turnout_gap/check.R` with readxl. [Script](check.R) matches the survey workbook's selected wards by corporation and number, excluding the pilot. [34 ward-by-sex cells](results/turnout.csv) include both denominators and the total-vote discrepancy.
+Run `Rscript findings/f017_turnout_gap/check.R` with readxl. [Script](check.R) matches the survey workbook's selected wards by corporation and number, excluding the pilot. [34 ward-by-sex cells](results/turnout.csv) include both denominators and the total-vote discrepancy.
 
 ## Implications
 

@@ -6,7 +6,7 @@
 
 # Read coefficient names before attaching display labels
 
-Run `Rscript --vanilla findings/f008_coefficient_labels/check.R` with readxl. [Nine cells](results/controls.csv) link PDF rows to named coefficients. The script stops if a cell fails to reproduce. In 2_DataAnalysis.R, compare the model formulas at lines 239, 415 and 818 with positional labels around 383, 512 and 898.
+Run `Rscript findings/f008_coefficient_labels/check.R` with readxl. [Nine cells](results/controls.csv) link PDF rows to named coefficients. The script stops if a cell fails to reproduce. In 2_DataAnalysis.R, compare the model formulas at lines 239, 415 and 818 with positional labels around 383, 512 and 898.
 
 * A3 column 4 prints −.127 beneath education. That is the woman respondent coefficient. The .005 printed for women is homeownership. Age .012 is marriage.
 * A4 column 4 prints .005 for OBC and .047 for SC/ST. The preparation code at lines 68–72 assigns category 1 to Hindu SC/ST and category 2 to Hindu OBC. The two rows are reversed.
